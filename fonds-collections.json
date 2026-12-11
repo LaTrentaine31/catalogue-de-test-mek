@@ -1,0 +1,92 @@
+{
+  "le_symon": {
+    "image": "le_symon.webp",
+    "opacity": 0.6,
+    "position": "center 15%",
+    "size": "contain"
+  },
+  "latrentaine31": {
+    "image": "latrentaine31.webp",
+    "opacity": 0.57,
+    "position": "center 20%",
+    "size": "cover"
+  },
+  "absinnte": {
+    "image": "absinnte.webp",
+    "opacity": 0.38,
+    "position": "center 25%",
+    "size": "cover"
+  },
+  "pikendil": {
+    "image": "pikendil.webp",
+    "opacity": 0.57,
+    "position": "center 10%",
+    "size": "cover"
+  },
+  "matpis54": {
+    "image": "matpis54.webp",
+    "opacity": 0.55,
+    "position": "center 15%",
+    "size": "cover"
+  },
+  "hn_darkounet": {
+    "image": "hn_darkounet.webp",
+    "opacity": 0.45,
+    "position": "center center",
+    "size": "cover"
+  },
+  "kazehs": {
+    "image": "kazehs.webp",
+    "opacity": 0.55,
+    "position": "center 15%",
+    "size": "cover"
+  },
+  "tormod0304": {
+    "image": "tormod0304.webp",
+    "opacity": 0.4,
+    "position": "center 15%",
+    "size": "cover"
+  },
+  "theaciz": {
+    "image": "theaciz.webp",
+    "opacity": 0.55,
+    "position": "center 15%",
+    "size": "cover"
+  },
+  "arlequinhs": {
+    "image": "arlequinhs.webp",
+    "opacity": 0.55,
+    "position": "center 15%",
+    "size": "cover"
+  },
+  "rawend2278": {
+    "image": "rawend2278.webp",
+    "opacity": 0.55,
+    "position": "center 15%",
+    "size": "cover"
+  },
+  "chuinnocent": {
+    "image": "chuinnocent.webp",
+    "opacity": 0.48,
+    "position": "center center",
+    "size": "cover"
+  },
+  "mikawete": {
+    "image": "mikawete.webp",
+    "opacity": 0.48,
+    "position": "center center",
+    "size": "cover"
+  },
+  "wlitw77": {
+    "image": "wlitw77.webp",
+    "opacity": 0.48,
+    "position": "center center",
+    "size": "cover"
+  },
+  "univers": {
+    "image": "univers.webp",
+    "opacity": 0.48,
+    "position": "center center",
+    "size": "cover"
+  }
+}
