@@ -35,3 +35,6 @@
 
 /* ART 08 — portes illustrées */
 .v6-art-home .v6-grid:has(.v6-art-door){grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:15px}.v6-art-home .v6-art-door{padding:5px 5px 12px;border:3px double #c6a05d;border-radius:48% 48% 8px 8px / 22% 22% 8px 8px;overflow:hidden;background:radial-gradient(ellipse at top,#34465b,#101b29 80%);min-height:180px;justify-content:flex-start}.v6-art-door img,.v6-door-symbol{width:100%;aspect-ratio:1.23;object-fit:cover;border-radius:48% 48% 4px 4px / 22% 22% 4px 4px}.v6-door-symbol{display:grid;place-items:center;background:radial-gradient(ellipse,#635033,#111d2c 75%);font:56px Georgia;color:#e9c987}.v6-art-door>span:last-child{font:normal 17px Georgia,serif;color:#ffe2a0;padding:5px;line-height:1.3}.v6-art-home .v6-art-door:hover{box-shadow:0 0 22px #d6b77c55}.v6-art-home h2{font-family:Georgia,serif}.v6-art-home .panel:has(.v6-art-door){grid-row:2}.v6-art-home .v6-art-feature-body{background:radial-gradient(ellipse at left,#a8874b26,transparent 65%);padding:12px;border-radius:8px}
+
+/* ART 09 — bannière panoramique */
+.v6-art-banner img{width:100%;height:auto;max-height:none;object-fit:contain}.v6-art-home .v6-hero{padding:10px 10px 22px}.v6-art-heading{border-top:1px solid #a88a53}
