@@ -38,3 +38,5 @@
 
 /* ART 09 — bannière panoramique */
 .v6-art-banner img{width:100%;height:auto;max-height:none;object-fit:contain}.v6-art-home .v6-hero{padding:10px 10px 22px}.v6-art-heading{border-top:1px solid #a88a53}
+/* ART 10 */
+#content .v6-pantheon .v6-honor-medal{width:88px;height:88px;flex:0 0 88px;background:none;border:0;box-shadow:none;border-radius:0;padding:0}.v6-honor-medal img,.v6-medal i img{width:100%;height:100%;object-fit:contain;display:block}.v6-medal i:has(img){width:54px;height:54px;background:none;border:0;border-radius:0}.v6-honor-medal img{filter:drop-shadow(0 3px 5px #0009)}@media(max-width:620px){#content .v6-pantheon .v6-honor-medal{width:68px;height:68px;flex-basis:68px}}
