@@ -1133,5 +1133,22 @@
     "rarity": "Full Art",
     "stars": 5,
     "category": "ordinaire"
+  },
+  {
+    "id": "157",
+    "name": "Absinte, la cavalière du Fiel",
+    "image": "https://cdn.streamelements.com/uploads/01m9jvr8rtgx5620v7n8qt666m.webp",
+    "rarity": "Légendaire signature",
+    "stars": 4,
+    "category": "signature"
+  },
+  {
+    "id": "terresenglouties",
+    "name": "Terres Englouties",
+    "image": "https://cdn.streamelements.com/uploads/01m9kvqr9e1h699zx25aqzebqt.webp",
+    "rarity": "Absinte",
+    "category": "absinte",
+    "stars": 0,
+    "secret": true
   }
 ]

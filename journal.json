@@ -204,5 +204,212 @@
     "title": "Sceau Astral",
     "description": "",
     "card": ""
+  },
+  {
+    "id": "signature157:absinnte",
+    "at": 1797003640306,
+    "category": "distinction",
+    "who": "absinnte",
+    "title": "Obtention : Absinte, la cavalière du Fiel",
+    "description": "Carte offerte à absinnte.",
+    "card": "157"
+  },
+  {
+    "id": "z:sagittaire",
+    "at": 1797014883317,
+    "category": "zodiaque",
+    "who": "kazehs",
+    "title": "Mystère résolu : Sagittaire",
+    "description": "Une carte originelle et une classique débloquée.",
+    "card": "152"
+  },
+  {
+    "id": "clue:capricorne:1",
+    "at": 1797009716562,
+    "category": "zodiaque",
+    "who": "LaTrentaine31",
+    "title": "Indice astral découvert",
+    "description": "Nul ne peut écrire la dernière page avant la première, sauf celui qui transforme la fin en origine.",
+    "card": ""
+  },
+  {
+    "id": "clue:poissons:1",
+    "at": 1797010336315,
+    "category": "zodiaque",
+    "who": "Absinnte",
+    "title": "Indice astral découvert",
+    "description": "Je ne suis pas un passage. Ceux qui me confondent avec l'un d'eux ignorent la véritable nature de mon existence.",
+    "card": ""
+  },
+  {
+    "id": "clue:verseau:2",
+    "at": 1797008797664,
+    "category": "zodiaque",
+    "who": "mikawete",
+    "title": "Indice astral découvert",
+    "description": "Six furent les premiers à me posséder, au terme d'une seule victoire.",
+    "card": ""
+  },
+  {
+    "id": "astral:kazehs:1",
+    "at": 1797014883317,
+    "category": "distinction",
+    "who": "kazehs",
+    "title": "Sceau Astral",
+    "description": "",
+    "card": ""
+  },
+  {
+    "id": "z:poissons",
+    "at": 1797095316659,
+    "category": "zodiaque",
+    "who": "pikendil",
+    "title": "Mystère résolu : Poissons",
+    "description": "Une carte originelle et une classique débloquée.",
+    "card": "155"
+  },
+  {
+    "id": "astral:pikendil:2",
+    "at": 1797095316659,
+    "category": "distinction",
+    "who": "pikendil",
+    "title": "Sceau Astral Suprême",
+    "description": "",
+    "card": ""
+  },
+  {
+    "id": "z:capricorne",
+    "at": 1797095494099,
+    "category": "zodiaque",
+    "who": "latrentaine31",
+    "title": "Mystère résolu : Capricorne",
+    "description": "Une carte originelle et une classique débloquée.",
+    "card": "153"
+  },
+  {
+    "id": "astral:latrentaine31:1",
+    "at": 1797095494099,
+    "category": "distinction",
+    "who": "latrentaine31",
+    "title": "Sceau Astral",
+    "description": "",
+    "card": ""
+  },
+  {
+    "id": "archive:astrarque:premiere-recompense",
+    "at": "2026-12-12",
+    "category": "raid",
+    "who": "arlequinhs · LaTrentaine31 · Pikendil · rawend2278",
+    "title": "Première obtention : Terres Englouties",
+    "description": "Quatre participants récompensés après une victoire contre L’Astrarque. Heure exacte non enregistrée.",
+    "card": "terresenglouties"
+  },
+  {
+    "id": "clue:gemeaux:2",
+    "at": 1797173558189,
+    "category": "zodiaque",
+    "who": "Pikendil",
+    "title": "Indice astral découvert",
+    "description": "La dignité de l'un ne suffit pas à vaincre son éternel adversaire.",
+    "card": ""
+  },
+  {
+    "id": "clue:poissons:2",
+    "at": 1797173914838,
+    "category": "zodiaque",
+    "who": "TheAciz",
+    "title": "Indice astral découvert",
+    "description": "Lorsque tu auras trouvé ce qui absorbe toute lumière, souviens-toi que les secrets du Grimoire ne résident pas uniquement dans ses pages. Son nom renferme un cercle sans commencement ni fin.",
+    "card": ""
+  },
+  {
+    "id": "aventa:2",
+    "at": "2026-12-13T17:00:23.799Z",
+    "category": "fusion",
+    "who": "rawend2278",
+    "title": "Fusion destructrice d’Aventa",
+    "description": "",
+    "card": "117"
+  },
+  {
+    "id": "z:gemeaux",
+    "at": 1797266146311,
+    "category": "zodiaque",
+    "who": "theaciz",
+    "title": "Mystère résolu : Gémeaux",
+    "description": "Une carte originelle et une classique débloquée.",
+    "card": "146"
+  },
+  {
+    "id": "z:verseau",
+    "at": 1797268128849,
+    "category": "zodiaque",
+    "who": "chuinnocent",
+    "title": "Mystère résolu : Verseau",
+    "description": "Une carte originelle et une classique débloquée.",
+    "card": "154"
+  },
+  {
+    "id": "z:cancer",
+    "at": 1797268250750,
+    "category": "zodiaque",
+    "who": "wlitw77",
+    "title": "Mystère résolu : Cancer",
+    "description": "Une carte originelle et une classique débloquée.",
+    "card": "147"
+  },
+  {
+    "id": "astral:chuinnocent:1",
+    "at": 1797268128849,
+    "category": "distinction",
+    "who": "chuinnocent",
+    "title": "Sceau Astral",
+    "description": "",
+    "card": ""
+  },
+  {
+    "id": "astral:theaciz:1",
+    "at": 1797266146311,
+    "category": "distinction",
+    "who": "theaciz",
+    "title": "Sceau Astral",
+    "description": "",
+    "card": ""
+  },
+  {
+    "id": "astral:wlitw77:1",
+    "at": 1797268250750,
+    "category": "distinction",
+    "who": "wlitw77",
+    "title": "Sceau Astral",
+    "description": "",
+    "card": ""
+  },
+  {
+    "id": "z:serpentaire",
+    "at": 1797267222839,
+    "category": "zodiaque",
+    "who": "arlequinhs",
+    "title": "Découverte du Serpentaire",
+    "description": "Découvreur du Serpentaire",
+    "card": "156"
+  },
+  {
+    "id": "z:blessing",
+    "at": 1797267222841,
+    "category": "zodiaque",
+    "who": "Absinnte · kazehs · LaTrentaine31 · le_symon · mikawete · pikendil · rawend2278 · theaciz",
+    "title": "Bénédiction des Étoiles",
+    "description": "8 bénéficiaires, 16 voyages, 2 extras (Absinnte et mikawete).",
+    "card": ""
+  },
+  {
+    "id": "z:complete",
+    "at": 1797268250750,
+    "category": "zodiaque",
+    "who": "wlitw77",
+    "title": "Les douze mystères résolus",
+    "description": "Les douze cartes classiques sont débloquées.",
+    "card": ""
   }
 ]

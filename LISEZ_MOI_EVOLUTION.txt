@@ -1,0 +1,1 @@
+Version test : remplacer les fichiers du dépôt de test par le contenu du ZIP. app.js, index.html et dossier evolution nouveaux/modifiés. Les autres fichiers sont inchangés. Aperçu visuel uniquement, aucune commande active. Galerie partielle : illustrations identifiées seulement. Absinte provisoire. Ancienne image Terres Englouties conservée mais non affichée.
