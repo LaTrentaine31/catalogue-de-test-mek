@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-17T18:31:45.327Z",
+  "players": {
+    "latrentaine31": {
+      "__arenaAt": 1797524356667,
+      "__arenaUnlocked": 2,
+      "__arenas": {
+        "1": {
+          "at": 1797524356667,
+          "badge": "sylvestre",
+          "champion": "evo-sylvarion"
+        }
+      },
+      "__evolutionAt": 1797491344174,
+      "__starter": "evo-pikenpousse",
+      "__testPreparationV15": true,
+      "evo-pikendril": 1,
+      "evo-pikenpousse": 1,
+      "evo-sylvarion": 1,
+      "evo-welspark": 1
+    }
+  },
+  "arenaFirst": {},
+  "leagueFirst": null
+}
