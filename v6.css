@@ -83,3 +83,6 @@ body.personal-art #home-art{background-size:100% 100%,var(--personal-size,contai
 @media(max-width:600px){.collection-fold>summary{gap:10px;padding:12px}.collection-fold>summary .chapter-index{flex-basis:40px;width:40px;height:40px;font-size:22px}}
 
 .v6-achievements{margin:24px 0;padding:16px 20px;border:1px solid #a68b57;border-radius:12px;background:#14283e}.v6-achievements summary{cursor:pointer;color:#f4dfaa;font-size:1.3em;font-weight:bold}.v6-achievements[open] summary{margin-bottom:18px}
+
+/* Grimoire correctif 03 */
+.rule-chapter.rule-current{border-color:#8dbb8b;background:#18382f}.rule-current .chapter-label{display:flex;flex-direction:column;gap:6px}.rule-current .chapter-label b,.rule-current .chapter-arrow{color:#d5e9ba}.rule-current-label{font-size:.72em;letter-spacing:.08em;color:#b4dfa0;font-weight:600}.v6-art-home .v6-feature .mini{background:transparent;border:0;padding:0;box-shadow:none;border-radius:0}.v6-art-home .v6-feature .mini img{background:transparent;border:0;box-shadow:none;filter:drop-shadow(0 8px 12px #0006)}.v6-art-home .v6-feature .mini:focus-visible{outline:2px solid #e1c58d;outline-offset:5px}.v6-art-home .v6-art-feature-body{background:none}
