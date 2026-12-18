@@ -2324,7 +2324,7 @@
         "order": 2
       }
     ],
-    "bonusTravelCount": 14,
+    "bonusTravelCount": 15,
     "convergences": 4,
     "discoveries": {
       "95": {
@@ -2365,12 +2365,12 @@
       }
     },
     "initiates": {
-      "absinnte": 1797190811046,
-      "arlequinhs": 1797187914327,
-      "latrentaine31": 1797693277693,
-      "mikawete": 1797877776386,
-      "pikendil": 1796919994012,
-      "rawend2278": 1797886915766
+      "absinnte": 253402300799000,
+      "arlequinhs": 253402300799000,
+      "latrentaine31": 253402300799000,
+      "mikawete": 253402300799000,
+      "pikendil": 253402300799000,
+      "rawend2278": 253402300799000
     },
     "lastRaidResultId": "1796666293464-8-xotlu6va2hb",
     "livre": {
@@ -2445,6 +2445,15 @@
         "seal": "Silence",
         "symbol": "rune scellée",
         "title": "Libérateur du Symon"
+      },
+      {
+        "date": "2026-12-18T07:22:47.325Z",
+        "key": "latrentaine31",
+        "name": "LaTrentaine31",
+        "order": 3,
+        "seal": "Temps",
+        "symbol": "sablier",
+        "title": "Libérateur du Symon"
       }
     ],
     "series": [],
@@ -2456,14 +2465,14 @@
         "name": "absinnte"
       }
     },
-    "travelCount": 191,
+    "travelCount": 195,
     "travelDestinations": {
-      "altar": 88,
-      "books": 22,
+      "altar": 90,
+      "books": 24,
       "gare": 6,
       "inn": 5,
       "noel": 28,
-      "temps": 5
+      "temps": 6
     },
     "victories": 3,
     "voyages": {
